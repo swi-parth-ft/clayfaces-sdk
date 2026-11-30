@@ -11,7 +11,7 @@ from zipfile import ZipFile, ZIP_DEFLATED, ZIP_STORED
 root = Path(__file__).resolve().parents[1]
 destination = Path(sys.argv[1]).resolve() if len(sys.argv) > 1 else root / 'Releases'
 destination.mkdir(parents=True, exist_ok=True)
-name = 'Clayfaces-0.1.4'
+name = 'Clayfaces-0.1.5'
 archive = destination / (name + '.zip')
 fields = json.loads((root/'Catalog/ClayfacesControls.json').read_bytes())
 actions = json.loads((root/'Catalog/Actions.json').read_bytes())
