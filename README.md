@@ -2,7 +2,9 @@
 
 Clayfaces brings Softspot’s existing Luma head and detached-hand expressions into an iOS app or website. Wave raises the original waving hand. Laugh plays as a facial expression. Each gesture follows the hand visibility and 3.4-second timing in Softspot’s expression picker.
 
-The MIT license in `LICENSE` covers the original Clayfaces runtime and integration source, examples, and 26 original sticker SVGs. Three.js carries its own notice in `Web/vendor/THREE-LICENSE.txt`. Redistribution of the bundled character asset libraries is still under review.
+The Clayfaces contributors license all of their original work under MIT, including the code, examples, sticker artwork, and their contributions to the bundled character models and animations. [MIT license](LICENSE)
+
+Three.js carries its own [MIT notice](Web/vendor/THREE-LICENSE.txt). Some expression settings, eyelid shading, hand geometry and poses, and sticker prop and placement data use upstream inputs whose redistribution terms are unverified. The Clayfaces contributors can license only the rights they hold in those files. The same scope applies to the iOS and web versions.
 
 ## Try it on iOS
 
