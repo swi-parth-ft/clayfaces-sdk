@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400">
+  <title>Mutter Bubble</title>
+  <defs>
+    <radialGradient id="ink" cx=".29" cy=".22" r=".87">
+      <stop offset="0%" stop-color="#605565"/>
+      <stop offset="37%" stop-color="#3d3548"/>
+      <stop offset="72%" stop-color="#302d3d"/>
+      <stop offset="100%" stop-color="#292638"/>
+    </radialGradient>
+  </defs>
+  <g transform="translate(118 244) scale(1.6100 0.5700)">
+    <path d="M13 12 Q50 4 87 12 Q99 14 99 41 L98 66 Q97 84 83 86 L24 87 L15 98 L15 86 Q2 84 1 65 L1 36 Q1 16 13 12Z" fill="url(#ink)"/>
+    <path d="M21 34 L17 66 M30 31 L26 63 M14 44 L33 40 M13 56 L31 52" fill="none" stroke="#ffe0ac" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+    <path d="M43 32 L47 52 M48 65 L48.1 65" fill="none" stroke="#ffe0ac" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+    <path d="M61 63 L74 34 M60 37 L60.1 37 M75 60 L75.1 60" fill="none" stroke="#ffe0ac" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+    <path d="M85 36 L86 53 M86 64 L86.1 64" fill="none" stroke="#ffe0ac" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+  </g>
+</svg>

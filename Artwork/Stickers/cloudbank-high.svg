@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400">
+  <title>Cloudbank High</title>
+  <defs>
+    <radialGradient id="porcelain" cx=".29" cy=".22" r=".87">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="37%" stop-color="#f7fbff"/>
+      <stop offset="72%" stop-color="#e3e6f2"/>
+      <stop offset="100%" stop-color="#bac1d7"/>
+    </radialGradient>
+  </defs>
+  <g transform="translate(16 43) scale(3.7100 3.0900)">
+    <path d="M17 84 C1 84 -2 68 6 58 Q10 52 18 52 C16 39 23 29 34 28 C33 9 51 3 62 16 Q68 22 68 31 C82 22 95 33 92 49 C104 58 101 79 85 83 Q58 88 17 84Z" fill="url(#porcelain)"/>
+    <path d="M39 23 Q44 15 50 17" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.72"/>
+  </g>
+</svg>

@@ -1,0 +1,218 @@
+[
+  {
+    "id": "person_waving",
+    "name": "Wave"
+  },
+  {
+    "id": "face_blowing_a_kiss",
+    "name": "Flying Kiss"
+  },
+  {
+    "id": "face_with_tears_of_joy",
+    "name": "Laugh"
+  },
+  {
+    "id": "pouting_face",
+    "name": "Angry"
+  },
+  {
+    "id": "thinking_face",
+    "name": "Curious"
+  },
+  {
+    "id": "beKind",
+    "name": "Be Kind"
+  },
+  {
+    "id": "callMe",
+    "name": "Call Me"
+  },
+  {
+    "id": "chefs_kiss",
+    "name": "Chef’s Kiss"
+  },
+  {
+    "id": "crossed_fingers",
+    "name": "Crossed Fingers"
+  },
+  {
+    "id": "crying_face",
+    "name": "Crying Face"
+  },
+  {
+    "id": "dizzy_birds",
+    "name": "Dizzy Birds"
+  },
+  {
+    "id": "exploding_head",
+    "name": "Exploding Head"
+  },
+  {
+    "id": "face_screaming_in_fear",
+    "name": "Face Screaming In Fear"
+  },
+  {
+    "id": "face_with_hand_over_mouth",
+    "name": "Face With Hand Over Mouth"
+  },
+  {
+    "id": "face_with_party_horn",
+    "name": "Face With Party Horn"
+  },
+  {
+    "id": "face_with_rolling_eyes",
+    "name": "Face With Rolling Eyes"
+  },
+  {
+    "id": "face_with_starry_eyes",
+    "name": "Face With Starry Eyes"
+  },
+  {
+    "id": "face_with_steam_from_nose",
+    "name": "Face With Steam From Nose"
+  },
+  {
+    "id": "face_with_symbols_over_mouth",
+    "name": "Face With Symbols Over Mouth"
+  },
+  {
+    "id": "finger_heart",
+    "name": "Finger Heart"
+  },
+  {
+    "id": "fist_bump",
+    "name": "Fist Bump"
+  },
+  {
+    "id": "folded_hands",
+    "name": "Folded Hands"
+  },
+  {
+    "id": "grace_face",
+    "name": "Grace Face"
+  },
+  {
+    "id": "grinning_face_with_sweat",
+    "name": "Grinning Face With Sweat"
+  },
+  {
+    "id": "halo",
+    "name": "Halo"
+  },
+  {
+    "id": "happy_person_raising_one_hand",
+    "name": "Happy Person Raising One Hand"
+  },
+  {
+    "id": "head_in_clouds",
+    "name": "Head In Clouds"
+  },
+  {
+    "id": "hugging_face",
+    "name": "Hugging Face"
+  },
+  {
+    "id": "hushed_face",
+    "name": "Hushed Face"
+  },
+  {
+    "id": "peekaboo",
+    "name": "Peekaboo"
+  },
+  {
+    "id": "person_face_palm",
+    "name": "Person Face Palm"
+  },
+  {
+    "id": "person_gesturing_no",
+    "name": "Person Gesturing No"
+  },
+  {
+    "id": "person_gossiping",
+    "name": "Person Gossiping"
+  },
+  {
+    "id": "person_meditating",
+    "name": "Person Meditating"
+  },
+  {
+    "id": "person_nervous",
+    "name": "Person Nervous"
+  },
+  {
+    "id": "person_shrugging",
+    "name": "Person Shrugging"
+  },
+  {
+    "id": "person_tipping_hand",
+    "name": "Person Tipping Hand"
+  },
+  {
+    "id": "person_with_lightbulb",
+    "name": "Person With Lightbulb"
+  },
+  {
+    "id": "person_with_tissue",
+    "name": "Person With Tissue"
+  },
+  {
+    "id": "shushing_face",
+    "name": "Shushing Face"
+  },
+  {
+    "id": "sleeping_face",
+    "name": "Sleeping Face"
+  },
+  {
+    "id": "slightly_frowning_face",
+    "name": "Slightly Frowning Face"
+  },
+  {
+    "id": "smiling_face_with_heart-shaped_eyes",
+    "name": "Smiling Face With Heart-Shaped Eyes"
+  },
+  {
+    "id": "smiling_face_with_open_mouth_and_smiling_eyes",
+    "name": "Smiling Face With Open Mouth And Smiling Eyes"
+  },
+  {
+    "id": "smiling_face_with_smiling_eyes_and_three_hearts",
+    "name": "Smiling Face With Smiling Eyes And Three Hearts"
+  },
+  {
+    "id": "smirk",
+    "name": "Smirk"
+  },
+  {
+    "id": "talk_to_the_hand",
+    "name": "Talk To The Hand"
+  },
+  {
+    "id": "technologist",
+    "name": "Technologist"
+  },
+  {
+    "id": "thumbs_down",
+    "name": "Thumbs Down"
+  },
+  {
+    "id": "thumbs_up",
+    "name": "Thumbs Up"
+  },
+  {
+    "id": "victory_hand",
+    "name": "Victory Hand"
+  },
+  {
+    "id": "winking_face",
+    "name": "Winking Face"
+  },
+  {
+    "id": "winking_face_with_stuck_out_tongue",
+    "name": "Winking Face With Stuck Out Tongue"
+  },
+  {
+    "id": "yawn",
+    "name": "Yawn"
+  }
+]

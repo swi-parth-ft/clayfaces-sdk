@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400">
+  <title>Laughing Dewdrops</title>
+  <defs>
+    <radialGradient id="aqua" cx=".29" cy=".22" r=".87">
+      <stop offset="0%" stop-color="#e7fff8"/>
+      <stop offset="37%" stop-color="#91e1e1"/>
+      <stop offset="72%" stop-color="#5aacc9"/>
+      <stop offset="100%" stop-color="#536ca3"/>
+    </radialGradient>
+  </defs>
+  <g transform="translate(76 207) scale(0.5300 0.5400)">
+    <g transform="rotate(42 50 50)">
+      <path d="M48 4 Q49 -1 54 7 C58 18 64 30 75 43 C91 63 90 81 75 91 C60 102 35 98 23 85 C10 71 15 55 27 39 Q43 19 48 4Z" fill="url(#aqua)"/>
+      <path d="M30 55 Q24 67 30 76" fill="none" stroke="#f2fffc" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" opacity="0.77"/>
+      <ellipse cx="34" cy="48" rx="2" ry="3" fill="#ffffff" opacity="0.74"/>
+    </g>
+  </g>
+  <g transform="translate(271 207) scale(0.5300 0.5400)">
+    <g transform="rotate(-42 50 50)">
+      <path d="M48 4 Q49 -1 54 7 C58 18 64 30 75 43 C91 63 90 81 75 91 C60 102 35 98 23 85 C10 71 15 55 27 39 Q43 19 48 4Z" fill="url(#aqua)"/>
+      <path d="M30 55 Q24 67 30 76" fill="none" stroke="#f2fffc" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" opacity="0.77"/>
+      <ellipse cx="34" cy="48" rx="2" ry="3" fill="#ffffff" opacity="0.74"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400">
+  <title>Nostril Steam</title>
+  <defs>
+    <radialGradient id="mist" cx=".29" cy=".22" r=".87">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="37%" stop-color="#f2faff"/>
+      <stop offset="72%" stop-color="#d5e9f3"/>
+      <stop offset="100%" stop-color="#a3bdce"/>
+    </radialGradient>
+  </defs>
+  <g transform="translate(48 4) scale(2.9400 3.8900)">
+    <path d="M25 3 C33 24 42 31 53 39 Q62 45 63 55 C78 50 89 60 86 72 C101 77 98 91 88 95 C78 103 65 96 61 88 C43 95 34 82 38 71 C23 66 22 53 31 45 Q38 37 31 26 Q22 15 21 7 Q20 2 25 3Z" fill="url(#mist)"/>
+    <path d="M44 53 Q48 46 54 49" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.68"/>
+    <path d="M66 63 Q72 58 77 61" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.68"/>
+  </g>
+</svg>

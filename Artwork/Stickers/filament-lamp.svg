@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400">
+  <title>Filament Lamp</title>
+  <defs>
+    <radialGradient id="marigold" cx=".29" cy=".22" r=".87">
+      <stop offset="0%" stop-color="#fff5bf"/>
+      <stop offset="37%" stop-color="#ffd36c"/>
+      <stop offset="72%" stop-color="#ed983f"/>
+      <stop offset="100%" stop-color="#bf6340"/>
+    </radialGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2=".7" y2="1">
+      <stop offset="0%" stop-color="#d5d2e8"/>
+      <stop offset="37%" stop-color="#b7b7ce"/>
+      <stop offset="72%" stop-color="#9296ac"/>
+      <stop offset="100%" stop-color="#747992"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(69 7) scale(2.5900 3.8600)">
+    <path d="M39 72 C38 60 20 51 18 35 C15 18 29 4 49 4 C71 2 84 19 81 36 C79 52 62 60 60 73Z" fill="url(#marigold)"/>
+    <path d="M28 27 Q31 16 41 13" fill="none" stroke="#fff9df" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" opacity="0.88"/>
+    <path d="M45 73 L43 49 Q36 42 40 41 Q45 39 49 47 Q54 38 58 41 Q62 44 55 49 L54 73" fill="none" stroke="#aa6746" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+    <path d="M37 69 Q49 73 63 69 L61 85 Q59 94 50 96 Q42 96 39 87Z" fill="url(#metal)"/>
+    <path d="M40 75 Q50 78 60 74" fill="none" stroke="#77788f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+    <path d="M40 81 Q50 84 60 80" fill="none" stroke="#77788f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+    <path d="M40 87 Q50 90 60 86" fill="none" stroke="#77788f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+    <path d="M7 31 L2 30" fill="none" stroke="#f4be63" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+    <path d="M14 12 L9 8" fill="none" stroke="#f4be63" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+    <path d="M88 15 L94 10" fill="none" stroke="#f4be63" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+    <path d="M91 36 L98 37" fill="none" stroke="#f4be63" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+  </g>
+</svg>

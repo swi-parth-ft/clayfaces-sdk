@@ -1,0 +1,291 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>clayfaces.luma.notch.layout</key>
+	<string>headAndHands</string>
+	<key>luma.notch.headAndHands.tuning</key>
+	<dict>
+		<key>fingerCurl</key>
+		<real>1.0</real>
+		<key>gestureSpeed</key>
+		<real>1.0</real>
+		<key>gripSpread</key>
+		<real>1.0</real>
+		<key>gripTilt</key>
+		<real>0.0</real>
+		<key>handPoses</key>
+		<data>
+		eyJncmlwLmxlZnQiOnsieiI6MCwicGl0Y2giOjMuNSwieSI6My4yNSwieCI6
+		MCwieWF3IjowLCJzY2FsZSI6MSwicm9sbCI6MH0sInN0aWNrZXJcL3BlcnNv
+		bl9tZWRpdGF0aW5nLnJpZ2h0Ijp7InBpdGNoIjowLCJ6IjowLCJ5IjotNTIu
+		NzUsInJvbGwiOjAsInlhdyI6MCwieCI6NCwic2NhbGUiOjF9LCJzdGlja2Vy
+		XC9maW5nZXJfaGVhcnQubGVmdCI6eyJwaXRjaCI6MCwieiI6MCwieSI6LTc2
+		Ljc1LCJyb2xsIjowLCJ5YXciOjAsIngiOi01OC43NSwic2NhbGUiOjF9LCJ3
+		YXZlLnJpZ2h0Ijp7InoiOjAsInBpdGNoIjowLCJ5IjowLCJ4IjotMjAuMjUs
+		InlhdyI6MCwic2NhbGUiOjEsInJvbGwiOjB9LCJzdGlja2VyXC9wZXJzb25f
+		Z29zc2lwaW5nLnJpZ2h0Ijp7InBpdGNoIjowLCJ6IjowLCJ5IjotMTMuNzUs
+		InJvbGwiOjAsInlhdyI6MCwieCI6OC41LCJzY2FsZSI6MX0sImdyaXAucmln
+		aHQiOnsicGl0Y2giOjMuNSwieiI6MCwieSI6My4yNSwicm9sbCI6MCwieWF3
+		IjowLCJ4IjowLCJzY2FsZSI6MX0sInN0aWNrZXJcL2dyYWNlX2ZhY2UubGVm
+		dCI6eyJ6IjowLCJ4IjowLCJ5IjotMTYuNSwicGl0Y2giOjAsInlhdyI6MCwi
+		c2NhbGUiOjEsInJvbGwiOjB9LCJzdGlja2VyXC9wZXJzb25fbWVkaXRhdGlu
+		Zy5sZWZ0Ijp7InoiOjAsIngiOjQsInkiOi01Mi43NSwicGl0Y2giOjAsInlh
+		dyI6MCwic2NhbGUiOjEsInJvbGwiOjB9LCJzdGlja2VyXC90YWxrX3RvX3Ro
+		ZV9oYW5kLnJpZ2h0Ijp7InoiOjAsIngiOi0yNi41LCJ5IjowLCJwaXRjaCI6
+		MCwieWF3IjowLCJzY2FsZSI6MSwicm9sbCI6MH0sInN0aWNrZXJcL2JlS2lu
+		ZC5yaWdodCI6eyJ6IjowLCJwaXRjaCI6MCwieSI6LTM4LjI1LCJ4IjowLCJ5
+		YXciOjAsInNjYWxlIjoxLCJyb2xsIjowfSwic3RpY2tlclwvZ3JhY2VfZmFj
+		ZS5yaWdodCI6eyJ6IjowLCJ4IjowLCJ5IjotMTYuNSwicGl0Y2giOjAsInlh
+		dyI6MCwic2NhbGUiOjEsInJvbGwiOjB9LCJzdGlja2VyXC9iZUtpbmQubGVm
+		dCI6eyJwaXRjaCI6MCwieiI6MCwieSI6LTM4LjI1LCJyb2xsIjowLCJ5YXci
+		OjAsIngiOjAsInNjYWxlIjoxfX0=
+		</data>
+		<key>handsScale</key>
+		<real>1.0</real>
+		<key>headPitch</key>
+		<real>0.0</real>
+		<key>headRoll</key>
+		<real>0.0</real>
+		<key>headScale</key>
+		<real>1.0</real>
+		<key>headX</key>
+		<real>0.0</real>
+		<key>headY</key>
+		<real>14.0</real>
+		<key>headYaw</key>
+		<real>0.0</real>
+		<key>headZ</key>
+		<real>0.0</real>
+		<key>leftHandScale</key>
+		<real>1.0</real>
+		<key>phaseExpressions</key>
+		<dict>
+			<key>angry</key>
+			<dict>
+				<key>After pose</key>
+				<string>Angry</string>
+				<key>Before pose</key>
+				<string>Angry</string>
+			</dict>
+			<key>curious</key>
+			<dict>
+				<key>After pose</key>
+				<string>Neutral</string>
+			</dict>
+			<key>laugh</key>
+			<dict>
+				<key>After pose</key>
+				<string>Smile</string>
+			</dict>
+			<key>sticker/exploding_head</key>
+			<dict>
+				<key>After pose</key>
+				<string>Surprise</string>
+			</dict>
+			<key>sticker/face_with_rolling_eyes</key>
+			<dict>
+				<key>After pose</key>
+				<string>Neutral</string>
+				<key>Before pose</key>
+				<string>Neutral</string>
+			</dict>
+			<key>sticker/face_with_steam_from_nose</key>
+			<dict>
+				<key>After pose</key>
+				<string>Angry</string>
+				<key>Before pose</key>
+				<string>Angry</string>
+			</dict>
+			<key>sticker/face_with_symbols_over_mouth</key>
+			<dict>
+				<key>After pose</key>
+				<string>Angry</string>
+				<key>Before pose</key>
+				<string>Angry</string>
+			</dict>
+			<key>sticker/hushed_face</key>
+			<dict>
+				<key>After pose</key>
+				<string>Surprise</string>
+				<key>Before pose</key>
+				<string>Surprise</string>
+			</dict>
+			<key>sticker/sleeping_face</key>
+			<dict>
+				<key>After pose</key>
+				<string>Neutral</string>
+				<key>Before pose</key>
+				<string>Neutral</string>
+			</dict>
+			<key>sticker/slightly_frowning_face</key>
+			<dict>
+				<key>After pose</key>
+				<string>Sad</string>
+				<key>Before pose</key>
+				<string>Sad</string>
+			</dict>
+			<key>sticker/talk_to_the_hand</key>
+			<dict>
+				<key>After pose</key>
+				<string>Neutral</string>
+				<key>Before pose</key>
+				<string>Angry</string>
+			</dict>
+		</dict>
+		<key>phaseLayers</key>
+		<dict>
+			<key>sticker/beKind/Left hand</key>
+			<dict>
+				<key>During pose</key>
+				<string>Behind notch</string>
+			</dict>
+			<key>sticker/beKind/Right hand</key>
+			<dict>
+				<key>During pose</key>
+				<string>Behind notch</string>
+			</dict>
+			<key>sticker/crossed_fingers/Right hand</key>
+			<dict>
+				<key>During pose</key>
+				<string>Behind notch</string>
+			</dict>
+			<key>sticker/face_screaming_in_fear/Left hand</key>
+			<dict>
+				<key>During pose</key>
+				<string>Behind notch</string>
+			</dict>
+			<key>sticker/face_screaming_in_fear/Right hand</key>
+			<dict>
+				<key>During pose</key>
+				<string>Behind notch</string>
+			</dict>
+			<key>sticker/folded_hands/Left hand</key>
+			<dict>
+				<key>During pose</key>
+				<string>Behind notch</string>
+			</dict>
+			<key>sticker/folded_hands/Right hand</key>
+			<dict>
+				<key>During pose</key>
+				<string>Behind notch</string>
+			</dict>
+			<key>sticker/person_nervous/Right hand</key>
+			<dict>
+				<key>During pose</key>
+				<string>Behind notch</string>
+			</dict>
+			<key>sticker/yawn/Left hand</key>
+			<dict>
+				<key>During pose</key>
+				<string>Behind notch</string>
+			</dict>
+		</dict>
+		<key>poseDurations</key>
+		<dict/>
+		<key>poseKeyframes</key>
+		<data>
+		eyJzdGlja2VyXC9odXNoZWRfZmFjZVwvSGVhZFwvcGhhc2VzIjpbeyJ0cmFu
+		c2Zvcm0iOnsieiI6MCwieCI6MCwieSI6MCwicGl0Y2giOjAsInlhdyI6MCwi
+		c2NhbGUiOjEsInJvbGwiOjB9LCJmcmFtZSI6ODU4MH0seyJ0cmFuc2Zvcm0i
+		OnsieiI6MCwieCI6MCwieSI6MCwicGl0Y2giOjAsInlhdyI6MCwic2NhbGUi
+		OjEsInJvbGwiOjB9LCJmcmFtZSI6MjYwMDB9LHsidHJhbnNmb3JtIjp7Inoi
+		OjAsIngiOjAsInkiOjAsInBpdGNoIjowLCJ5YXciOjAsInNjYWxlIjoxLCJy
+		b2xsIjowfSwiZnJhbWUiOjUwMDAwfV0sInN0aWNrZXJcL2ZvbGRlZF9oYW5k
+		c1wvTGVmdCBoYW5kXC9waGFzZXMiOlt7InRyYW5zZm9ybSI6eyJ6IjowLCJ4
+		IjowLCJ5IjowLCJwaXRjaCI6MCwieWF3IjowLCJzY2FsZSI6MSwicm9sbCI6
+		MH0sImZyYW1lIjo4NTgwfSx7InRyYW5zZm9ybSI6eyJ6IjowLCJ4IjowLCJ5
+		IjotMTcsInBpdGNoIjowLCJ5YXciOjAsInNjYWxlIjoxLCJyb2xsIjowfSwi
+		ZnJhbWUiOjI2MDAwfSx7InRyYW5zZm9ybSI6eyJ6IjowLCJ4IjowLCJ5Ijow
+		LCJwaXRjaCI6MCwieWF3IjowLCJzY2FsZSI6MSwicm9sbCI6MH0sImZyYW1l
+		Ijo1MDAwMH1dLCJzdGlja2VyXC9mYWNlX3NjcmVhbWluZ19pbl9mZWFyXC9M
+		ZWZ0IGhhbmQiOlt7InRyYW5zZm9ybSI6eyJwaXRjaCI6MCwieiI6MCwieSI6
+		MCwicm9sbCI6MCwieWF3IjowLCJ4IjowLCJzY2FsZSI6MX0sImZyYW1lIjoy
+		NTAwMH1dLCJzdGlja2VyXC9mYWNlX3NjcmVhbWluZ19pbl9mZWFyXC9IZWFk
+		IjpbeyJ0cmFuc2Zvcm0iOnsicGl0Y2giOjAsInoiOjAsInkiOi0yMC4yNSwi
+		cm9sbCI6MCwieWF3IjowLCJ4IjowLCJzY2FsZSI6MX0sImZyYW1lIjozMjA4
+		M31dLCJhbmdyeVwvSGVhZCI6W3sidHJhbnNmb3JtIjp7InoiOjIzNi41LCJ4
+		IjowLCJ5IjoyNS4yNSwicGl0Y2giOjAsInlhdyI6MCwic2NhbGUiOjAuNDEw
+		MDAwMDAwMDAwMDAwMDMsInJvbGwiOjB9LCJmcmFtZSI6MjI1MDB9XSwic3Rp
+		Y2tlclwvZXhwbG9kaW5nX2hlYWRcL0hlYWQiOlt7InRyYW5zZm9ybSI6eyJw
+		aXRjaCI6MCwieiI6LTYzLjUsInkiOjAsInJvbGwiOjAsInlhdyI6MCwieCI6
+		MCwic2NhbGUiOjF9LCJmcmFtZSI6MzA0MTd9XSwic3RpY2tlclwvZmFjZV93
+		aXRoX3N0YXJyeV9leWVzXC9IZWFkXC9waGFzZXMiOlt7InRyYW5zZm9ybSI6
+		eyJ6IjowLCJ4IjowLCJ5IjowLCJwaXRjaCI6MCwieWF3IjowLCJzY2FsZSI6
+		MSwicm9sbCI6MH0sImZyYW1lIjo4NTgwfSx7InRyYW5zZm9ybSI6eyJ6Ijox
+		MTguMjUsIngiOjAsInkiOjExLCJwaXRjaCI6MCwieWF3IjowLCJzY2FsZSI6
+		MS4wMSwicm9sbCI6MH0sImZyYW1lIjoyNjAwMH0seyJ0cmFuc2Zvcm0iOnsi
+		eiI6MCwieCI6MCwieSI6MCwicGl0Y2giOjAsInlhdyI6MCwic2NhbGUiOjEs
+		InJvbGwiOjB9LCJmcmFtZSI6NTAwMDB9XSwic3RpY2tlclwveWF3blwvTGVm
+		dCBoYW5kXC9waGFzZXMiOlt7InRyYW5zZm9ybSI6eyJ6IjowLCJ4IjowLCJ5
+		IjowLCJwaXRjaCI6MCwieWF3IjowLCJzY2FsZSI6MSwicm9sbCI6MH0sImZy
+		YW1lIjo4NTgwfSx7InRyYW5zZm9ybSI6eyJ6IjowLCJ4IjowLCJ5IjotMzAs
+		InBpdGNoIjowLCJ5YXciOjAsInNjYWxlIjoxLCJyb2xsIjowfSwiZnJhbWUi
+		OjI2MDAwfSx7InRyYW5zZm9ybSI6eyJ6IjowLCJ4IjowLCJ5IjowLCJwaXRj
+		aCI6MCwieWF3IjowLCJzY2FsZSI6MSwicm9sbCI6MH0sImZyYW1lIjo1MDAw
+		MH1dLCJzdGlja2VyXC9mYWNlX3dpdGhfc3RlYW1fZnJvbV9ub3NlXC9IZWFk
+		IjpbeyJ0cmFuc2Zvcm0iOnsieiI6MTE5LCJ4IjowLCJ5IjozMywicGl0Y2gi
+		OjAsInlhdyI6MCwic2NhbGUiOjAuOCwicm9sbCI6MH0sImZyYW1lIjoyMjA4
+		M31dLCJzdGlja2VyXC9mYWNlX3dpdGhfc3ltYm9sc19vdmVyX21vdXRoXC9I
+		ZWFkXC9waGFzZXMiOlt7InRyYW5zZm9ybSI6eyJwaXRjaCI6MCwieiI6MCwi
+		eSI6MCwicm9sbCI6MCwieWF3IjowLCJ4IjowLCJzY2FsZSI6MX0sImZyYW1l
+		Ijo4NTgwfSx7InRyYW5zZm9ybSI6eyJwaXRjaCI6MCwieiI6MTM3LjI1LCJ5
+		IjoxMywicm9sbCI6MCwieWF3IjowLCJ4IjowLCJzY2FsZSI6MX0sImZyYW1l
+		IjoyNjAwMH0seyJ0cmFuc2Zvcm0iOnsicGl0Y2giOjAsInoiOjAsInkiOjAs
+		InJvbGwiOjAsInlhdyI6MCwieCI6MCwic2NhbGUiOjF9LCJmcmFtZSI6NTAw
+		MDB9XSwic3RpY2tlclwvZm9sZGVkX2hhbmRzXC9IZWFkXC9waGFzZXMiOlt7
+		InRyYW5zZm9ybSI6eyJwaXRjaCI6MCwieiI6MCwieSI6MCwicm9sbCI6MCwi
+		eWF3IjowLCJ4IjowLCJzY2FsZSI6MX0sImZyYW1lIjo4NTgwfSx7InRyYW5z
+		Zm9ybSI6eyJwaXRjaCI6MCwieiI6MCwieSI6LTE3LCJyb2xsIjowLCJ5YXci
+		OjAsIngiOjAsInNjYWxlIjoxfSwiZnJhbWUiOjI2MDAwfSx7InRyYW5zZm9y
+		bSI6eyJwaXRjaCI6MCwieiI6MCwieSI6MCwicm9sbCI6MCwieWF3IjowLCJ4
+		IjowLCJzY2FsZSI6MX0sImZyYW1lIjo1MDAwMH1dLCJzdGlja2VyXC95YXdu
+		XC9IZWFkXC9waGFzZXMiOlt7InRyYW5zZm9ybSI6eyJ6IjowLCJ4IjowLCJ5
+		IjowLCJwaXRjaCI6MCwieWF3IjowLCJzY2FsZSI6MSwicm9sbCI6MH0sImZy
+		YW1lIjo4NTgwfSx7InRyYW5zZm9ybSI6eyJ6IjowLCJ4IjowLCJ5IjowLCJw
+		aXRjaCI6MCwieWF3IjowLCJzY2FsZSI6MSwicm9sbCI6MH0sImZyYW1lIjoy
+		NjAwMH0seyJ0cmFuc2Zvcm0iOnsieiI6MCwieCI6MCwieSI6MCwicGl0Y2gi
+		OjAsInlhdyI6MCwic2NhbGUiOjEsInJvbGwiOjB9LCJmcmFtZSI6NTAwMDB9
+		XSwic3RpY2tlclwvZm9sZGVkX2hhbmRzXC9SaWdodCBoYW5kXC9waGFzZXMi
+		Olt7InRyYW5zZm9ybSI6eyJwaXRjaCI6MCwieiI6MCwieSI6MCwicm9sbCI6
+		MCwieWF3IjowLCJ4IjowLCJzY2FsZSI6MX0sImZyYW1lIjo4NTgwfSx7InRy
+		YW5zZm9ybSI6eyJwaXRjaCI6MCwieiI6MCwieSI6LTE3LCJyb2xsIjowLCJ5
+		YXciOjAsIngiOjAsInNjYWxlIjoxfSwiZnJhbWUiOjI2MDAwfSx7InRyYW5z
+		Zm9ybSI6eyJwaXRjaCI6MCwieiI6MCwieSI6MCwicm9sbCI6MCwieWF3Ijow
+		LCJ4IjowLCJzY2FsZSI6MX0sImZyYW1lIjo1MDAwMH1dfQ==
+		</data>
+		<key>poseOverrides</key>
+		<dict>
+			<key>grip</key>
+			<dict>
+				<key>fingerCurl</key>
+				<real>1.0</real>
+				<key>gripTilt</key>
+				<real>0.0</real>
+			</dict>
+			<key>wave</key>
+			<dict>
+				<key>headX</key>
+				<real>0.0</real>
+			</dict>
+		</dict>
+		<key>revealSpeed</key>
+		<real>1.0</real>
+		<key>rightHandScale</key>
+		<real>1.0</real>
+		<key>waveSwing</key>
+		<real>1.0</real>
+		<key>windowHeight</key>
+		<real>203.0</real>
+		<key>windowWidth</key>
+		<real>296.0</real>
+	</dict>
+	<key>luma.notch.stickerEffects.tuning.v1</key>
+	<data>
+	eyJkaXp6eV9iaXJkcyI6eyJlbGVtZW50cyI6e30sIndob2xlIjp7ImlzVmlzaWJsZSI6
+	dHJ1ZSwieWF3IjowLCJwaGFzZSI6MCwieiI6MCwieSI6MCwicGl0Y2giOjAsIngiOjAs
+	InNjYWxlIjoxLjIzLCJvcGFjaXR5IjoxLCJzcGVlZCI6MSwicm9sbCI6MCwiaW50ZW5z
+	aXR5IjoxfX19
+	</data>
+</dict>
+</plist>

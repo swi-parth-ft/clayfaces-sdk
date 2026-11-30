@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400">
+  <title>Orbit Arc Far</title>
+  <defs/>
+  <path d="M39 157 C65 112 243 96 325 131" fill="none" stroke="#8bbfc4" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.67"/>
+  <g transform="translate(0 -1)">
+    <path d="M39 157 C65 112 243 96 325 131" fill="none" stroke="#e2fcf2" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.88"/>
+  </g>
+  <ellipse cx="332" cy="134" rx="2" ry="2" fill="#a1dcd6" opacity="0.88"/>
+  <ellipse cx="338" cy="138" rx="1.2" ry="1.2" fill="#a1dcd6" opacity="0.88"/>
+  <ellipse cx="35" cy="164" rx="1.7" ry="1.7" fill="#a1dcd6" opacity="0.88"/>
+</svg>

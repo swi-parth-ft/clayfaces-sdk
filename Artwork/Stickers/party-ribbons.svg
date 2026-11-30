@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400">
+  <title>Party Ribbons</title>
+  <defs>
+    <radialGradient id="rose" cx=".29" cy=".22" r=".87">
+      <stop offset="0%" stop-color="#ffd6da"/>
+      <stop offset="37%" stop-color="#ff97a6"/>
+      <stop offset="72%" stop-color="#e55a83"/>
+      <stop offset="100%" stop-color="#ad3c76"/>
+    </radialGradient>
+    <radialGradient id="marigold" cx=".29" cy=".22" r=".87">
+      <stop offset="0%" stop-color="#fff5bf"/>
+      <stop offset="37%" stop-color="#ffd36c"/>
+      <stop offset="72%" stop-color="#ed983f"/>
+      <stop offset="100%" stop-color="#bf6340"/>
+    </radialGradient>
+    <radialGradient id="periwinkle" cx=".29" cy=".22" r=".87">
+      <stop offset="0%" stop-color="#eeedff"/>
+      <stop offset="37%" stop-color="#bbc0fa"/>
+      <stop offset="72%" stop-color="#8995d9"/>
+      <stop offset="100%" stop-color="#6460a0"/>
+    </radialGradient>
+    <radialGradient id="wing" cx=".29" cy=".22" r=".87">
+      <stop offset="0%" stop-color="#d8fff1"/>
+      <stop offset="37%" stop-color="#78d3c5"/>
+      <stop offset="72%" stop-color="#3aa5a0"/>
+      <stop offset="100%" stop-color="#377f91"/>
+    </radialGradient>
+  </defs>
+  <g transform="translate(140 7) scale(0.3800 0.3700)">
+    <g transform="rotate(-19 50 50)">
+      <path d="M19 68 Q33 57 37 40 Q41 22 65 14 L78 29 Q59 36 56 51 Q51 74 31 87Z" fill="url(#rose)"/>
+      <path d="M39 41 Q42 28 55 23" fill="none" stroke="#fff5e2" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.65"/>
+    </g>
+  </g>
+  <g transform="translate(313 15) scale(0.4200 0.4100)">
+    <g transform="rotate(-2 50 50)">
+      <path d="M18 22 Q42 33 50 55 Q56 69 74 66 L79 80 Q53 93 39 68 Q30 46 15 42Z" fill="url(#marigold)"/>
+      <path d="M25 29 Q37 37 43 49" fill="none" stroke="#fff5e2" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.65"/>
+    </g>
+  </g>
+  <g transform="translate(220 37) scale(0.4500 0.4000)">
+    <g transform="rotate(15 50 50)">
+      <path d="M11 62 Q23 31 52 42 Q71 50 74 24 L90 30 Q83 68 53 60 Q34 52 25 78Z" fill="url(#wing)"/>
+      <path d="M22 55 Q31 44 42 45" fill="none" stroke="#fff5e2" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.65"/>
+    </g>
+  </g>
+  <g transform="translate(347 104) scale(0.3400 0.3600)">
+    <g transform="rotate(32 50 50)">
+      <path d="M19 68 Q33 57 37 40 Q41 22 65 14 L78 29 Q59 36 56 51 Q51 74 31 87Z" fill="url(#periwinkle)"/>
+      <path d="M39 41 Q42 28 55 23" fill="none" stroke="#fff5e2" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.65"/>
+    </g>
+  </g>
+  <g transform="translate(19 255) scale(0.4100 0.4000)">
+    <g transform="rotate(-19 50 50)">
+      <path d="M18 22 Q42 33 50 55 Q56 69 74 66 L79 80 Q53 93 39 68 Q30 46 15 42Z" fill="url(#rose)"/>
+      <path d="M25 29 Q37 37 43 49" fill="none" stroke="#fff5e2" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.65"/>
+    </g>
+  </g>
+  <g transform="translate(333 317) scale(0.3300 0.3200)">
+    <g transform="rotate(-2 50 50)">
+      <path d="M11 62 Q23 31 52 42 Q71 50 74 24 L90 30 Q83 68 53 60 Q34 52 25 78Z" fill="url(#marigold)"/>
+      <path d="M22 55 Q31 44 42 45" fill="none" stroke="#fff5e2" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.65"/>
+    </g>
+  </g>
+  <g transform="translate(27 333) scale(0.4200 0.4100)">
+    <g transform="rotate(15 50 50)">
+      <path d="M19 68 Q33 57 37 40 Q41 22 65 14 L78 29 Q59 36 56 51 Q51 74 31 87Z" fill="url(#wing)"/>
+      <path d="M39 41 Q42 28 55 23" fill="none" stroke="#fff5e2" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.65"/>
+    </g>
+  </g>
+  <g transform="translate(253 339) scale(0.3400 0.3400)">
+    <g transform="rotate(32 50 50)">
+      <path d="M18 22 Q42 33 50 55 Q56 69 74 66 L79 80 Q53 93 39 68 Q30 46 15 42Z" fill="url(#periwinkle)"/>
+      <path d="M25 29 Q37 37 43 49" fill="none" stroke="#fff5e2" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.65"/>
+    </g>
+  </g>
+  <g transform="translate(103 350) scale(0.4200 0.4000)">
+    <g transform="rotate(-19 50 50)">
+      <path d="M11 62 Q23 31 52 42 Q71 50 74 24 L90 30 Q83 68 53 60 Q34 52 25 78Z" fill="url(#rose)"/>
+      <path d="M22 55 Q31 44 42 45" fill="none" stroke="#fff5e2" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.65"/>
+    </g>
+  </g>
+</svg>

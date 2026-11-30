@@ -1,0 +1,672 @@
+{
+  "crying_face": {
+    "props": [
+      {
+        "image": "stickers/cheek-dewdrop.png",
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 20
+        }
+      }
+    ]
+  },
+  "dizzy_birds": {
+    "props": [
+      {
+        "image": "stickers/orbit-finches-near.png",
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 30
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "scale": 1,
+        "trail": "stickers/orbit-arc-near.png"
+      },
+      {
+        "image": "stickers/orbit-finches-far.png",
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": -30
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "scale": 1,
+        "trail": "stickers/orbit-arc-far.png"
+      }
+    ]
+  },
+  "exploding_head": {
+    "props": [
+      {
+        "image": "stickers/powder-burst.png",
+        "position": 0,
+        "shaders": [
+          {
+            "file": "cloud_tint_surface.metal",
+            "modifier": "surface"
+          }
+        ]
+      },
+      {
+        "image": "stickers/burst-ripple.png",
+        "position": {
+          "x": 0,
+          "y": 0.07,
+          "z": 1
+        },
+        "scale": 0.76,
+        "shaders": [
+          {
+            "file": "cloud_tint_surface.metal",
+            "modifier": "surface"
+          }
+        ]
+      },
+      {}
+    ]
+  },
+  "face_blowing_a_kiss": {
+    "props": [
+      {
+        "image": "stickers/kiss-petal.png",
+        "position": 15
+      }
+    ]
+  },
+  "face_with_party_horn": {
+    "props": [
+      {},
+      {
+        "image": "stickers/party-ribbons.png",
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 20
+        },
+        "scale": 0.8
+      }
+    ]
+  },
+  "face_with_starry_eyes": {
+    "props": [
+      {
+        "image": "stickers/honey-star-left.png",
+        "position": 20
+      },
+      {
+        "image": "stickers/honey-star-right.png",
+        "position": 20
+      }
+    ]
+  },
+  "face_with_steam_from_nose": {
+    "props": [
+      {
+        "adjustments": {
+          "age": [
+            {
+              "position": {
+                "x": 0,
+                "y": 0.036,
+                "z": 0
+              },
+              "value": "child"
+            },
+            {
+              "position": {
+                "x": 0,
+                "y": 0.024,
+                "z": 0
+              },
+              "value": "child_75"
+            },
+            {
+              "position": {
+                "x": 0,
+                "y": 0.015,
+                "z": 0
+              },
+              "value": "child_50"
+            },
+            {
+              "position": {
+                "x": 0,
+                "y": 0.006,
+                "z": 0
+              },
+              "value": "child_25"
+            }
+          ]
+        },
+        "image": "stickers/nostril-steam.png",
+        "position": {
+          "x": 0.18,
+          "y": -0.39,
+          "z": 15
+        },
+        "scale": 0.25
+      },
+      {
+        "adjustments": {
+          "age": [
+            {
+              "position": {
+                "x": 0,
+                "y": 0.036,
+                "z": 0
+              },
+              "value": "child"
+            },
+            {
+              "position": {
+                "x": 0,
+                "y": 0.024,
+                "z": 0
+              },
+              "value": "child_75"
+            },
+            {
+              "position": {
+                "x": 0,
+                "y": 0.015,
+                "z": 0
+              },
+              "value": "child_50"
+            },
+            {
+              "position": {
+                "x": 0,
+                "y": 0.006,
+                "z": 0
+              },
+              "value": "child_25"
+            }
+          ]
+        },
+        "image": "stickers/nostril-steam.png",
+        "position": {
+          "x": -0.18,
+          "y": -0.39,
+          "z": 15
+        },
+        "scale": {
+          "x": -0.25,
+          "y": 0.25,
+          "z": 0.25
+        }
+      }
+    ]
+  },
+  "face_with_symbols_over_mouth": {
+    "props": [
+      {
+        "adjustments": {
+          "age": [
+            {
+              "position": {
+                "x": 0,
+                "y": 0.04,
+                "z": 0
+              },
+              "value": "child"
+            },
+            {
+              "position": {
+                "x": 0,
+                "y": 0.03,
+                "z": 0
+              },
+              "value": "child_75"
+            },
+            {
+              "position": {
+                "x": 0,
+                "y": 0.02,
+                "z": 0
+              },
+              "value": "child_50"
+            },
+            {
+              "position": {
+                "x": 0,
+                "y": 0.01,
+                "z": 0
+              },
+              "value": "child_25"
+            }
+          ]
+        },
+        "image": "stickers/mutter-bubble.png",
+        "position": {
+          "x": 0,
+          "y": 0.025,
+          "z": 15
+        }
+      }
+    ]
+  },
+  "face_with_tears_of_joy": {
+    "props": [
+      {
+        "image": "stickers/laughing-dewdrops.png",
+        "position": {
+          "x": 0,
+          "y": 0.07,
+          "z": 20
+        }
+      }
+    ]
+  },
+  "grinning_face_with_sweat": {
+    "props": [
+      {
+        "image": "stickers/temple-dewdrop.png",
+        "position": {
+          "x": 0.7,
+          "y": 0.44,
+          "z": 30
+        }
+      }
+    ]
+  },
+  "halo": {
+    "props": [
+      {
+        "adjustments": {
+          "hair": [
+            {
+              "position": {
+                "x": -0.03,
+                "y": 0.1,
+                "z": 0
+              },
+              "value": [
+                "tightCurls_long_up_ball",
+                "tightCurls_long_up_highPuff",
+                "curly_long_upDo_fringe"
+              ]
+            }
+          ],
+          "headwear": [
+            {
+              "position": {
+                "x": -0.03,
+                "y": 0.1,
+                "z": 0
+              },
+              "value": [
+                "sombrero",
+                "chefHat",
+                "topHat",
+                "jesterHat"
+              ]
+            }
+          ]
+        },
+        "image": "stickers/sunring-near.png",
+        "position": {
+          "x": -0.03,
+          "y": 0.65,
+          "z": 30
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "scale": 0.7
+      },
+      {
+        "adjustments": {
+          "hair": [
+            {
+              "position": {
+                "x": -0.03,
+                "y": 0.1,
+                "z": 0
+              },
+              "value": [
+                "tightCurls_long_up_ball",
+                "tightCurls_long_up_highPuff",
+                "curly_long_upDo_fringe"
+              ]
+            }
+          ],
+          "headwear": [
+            {
+              "position": {
+                "x": -0.03,
+                "y": 0.1,
+                "z": 0
+              },
+              "value": [
+                "sombrero",
+                "chefHat",
+                "topHat",
+                "jesterHat"
+              ]
+            }
+          ]
+        },
+        "image": "stickers/sunring-far.png",
+        "position": {
+          "x": -0.03,
+          "y": 0.65,
+          "z": -30
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "scale": 0.7
+      }
+    ]
+  },
+  "head_in_clouds": {
+    "props": [
+      {
+        "image": "stickers/cloudbank-distant.png",
+        "position": {
+          "x": 0.56,
+          "y": -0.36,
+          "z": -30
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "scale": 0.25
+      },
+      {
+        "image": "stickers/cloudbank-low.png",
+        "position": {
+          "x": -0.48,
+          "y": -0.36,
+          "z": 20
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "scale": 0.3
+      },
+      {
+        "image": "stickers/cloudbank-distant.png",
+        "position": {
+          "x": -0.56,
+          "y": 0.4,
+          "z": -30
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "scale": 0.3
+      },
+      {
+        "image": "stickers/cloudbank-high.png",
+        "position": {
+          "x": 0.4,
+          "y": 0.48,
+          "z": 20
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "scale": 0.3
+      }
+    ]
+  },
+  "person_with_lightbulb": {
+    "props": [
+      {},
+      {
+        "image": "stickers/filament-lamp.png",
+        "position": {
+          "x": -0.03,
+          "y": 0.6,
+          "z": 15
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0.1
+        },
+        "scale": 0.25
+      }
+    ]
+  },
+  "sleeping_face": {
+    "props": [
+      {
+        "adjustments": {
+          "age": [
+            {
+              "position": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "value": "child"
+            },
+            {
+              "position": {
+                "x": 0,
+                "y": -0.01,
+                "z": 0
+              },
+              "value": "child_75"
+            },
+            {
+              "position": {
+                "x": 0,
+                "y": -0.02,
+                "z": 0
+              },
+              "value": "child_50"
+            },
+            {
+              "position": {
+                "x": 0,
+                "y": -0.03,
+                "z": 0
+              },
+              "value": "child_25"
+            }
+          ]
+        },
+        "image": "stickers/sleep-letters.png",
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 20
+        }
+      },
+      {
+        "adjustments": {
+          "age": [
+            {
+              "position": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "value": "child"
+            },
+            {
+              "position": {
+                "x": 0,
+                "y": -0.01,
+                "z": 0
+              },
+              "value": "child_75"
+            },
+            {
+              "position": {
+                "x": 0,
+                "y": -0.02,
+                "z": 0
+              },
+              "value": "child_50"
+            },
+            {
+              "position": {
+                "x": 0,
+                "y": -0.03,
+                "z": 0
+              },
+              "value": "child_25"
+            }
+          ]
+        },
+        "image": "stickers/sleep-letter-shade.png",
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 19
+        }
+      }
+    ]
+  },
+  "smiling_face_with_heart-shaped_eyes": {
+    "props": [
+      {
+        "image": "stickers/rose-heart-eyes.png",
+        "position": {
+          "x": -0.275,
+          "y": -0.05,
+          "z": 20
+        },
+        "rotation": 0.62
+      },
+      {
+        "image": "stickers/rose-heart-eyes.png",
+        "position": {
+          "x": 0.175,
+          "y": 0.025,
+          "z": 20
+        },
+        "rotation": -0.27
+      }
+    ]
+  },
+  "smiling_face_with_smiling_eyes_and_three_hearts": {
+    "props": [
+      {
+        "image": "stickers/floating-peony-heart.png",
+        "position": {
+          "x": 0.37,
+          "y": 0.42,
+          "z": 20
+        },
+        "rotation": -0.2,
+        "scale": 0.16
+      },
+      {
+        "image": "stickers/floating-peony-heart.png",
+        "position": {
+          "x": 0.3,
+          "y": -0.45,
+          "z": 20
+        },
+        "rotation": -0.1,
+        "scale": 0.16
+      },
+      {
+        "image": "stickers/floating-peony-heart.png",
+        "position": {
+          "x": -0.4,
+          "y": -0.28,
+          "z": 20
+        },
+        "rotation": 0.2,
+        "scale": 0.16
+      }
+    ]
+  },
+  "technologist": {
+    "props": [
+      {
+        "adjustments": {
+          "age": [
+            {
+              "position": {
+                "x": 0,
+                "y": 0.062,
+                "z": 0
+              },
+              "scale": {
+                "x": 1.15,
+                "y": 1.15,
+                "z": 1.15
+              },
+              "value": "child"
+            },
+            {
+              "position": {
+                "x": 0,
+                "y": 0.0465,
+                "z": 0
+              },
+              "scale": {
+                "x": 1.1125,
+                "y": 1.1125,
+                "z": 1.1125
+              },
+              "value": "child_75"
+            },
+            {
+              "position": {
+                "x": 0,
+                "y": 0.031,
+                "z": 0
+              },
+              "scale": {
+                "x": 1.075,
+                "y": 1.075,
+                "z": 1.075
+              },
+              "value": "child_50"
+            },
+            {
+              "position": {
+                "x": 0,
+                "y": 0.0155,
+                "z": 0
+              },
+              "scale": {
+                "x": 1.0375,
+                "y": 1.0375,
+                "z": 1.0375
+              },
+              "value": "child_25"
+            }
+          ]
+        },
+        "image": "stickers/seafoam-laptop.png",
+        "position": {
+          "x": 0,
+          "y": -0.606,
+          "z": 15
+        },
+        "scale": 0.6
+      }
+    ]
+  }
+}

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400">
+  <title>Floating Peony Heart</title>
+  <defs>
+    <radialGradient id="mulberry" cx=".29" cy=".22" r=".87">
+      <stop offset="0%" stop-color="#ffd3d5"/>
+      <stop offset="37%" stop-color="#f492aa"/>
+      <stop offset="72%" stop-color="#c85888"/>
+      <stop offset="100%" stop-color="#873e74"/>
+    </radialGradient>
+  </defs>
+  <g transform="translate(12 15) scale(3.7600 3.7600)">
+    <g transform="rotate(-4 50 50)">
+      <path d="M49 91 C40 88 12 65 6 48 C0 30 5 16 18 10 C30 4 42 11 48 21 C57 6 74 4 86 13 C99 22 100 39 93 54 C83 72 64 89 57 93 Q53 96 49 91Z" fill="url(#mulberry)"/>
+      <path d="M14 32 Q15 20 25 19" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" opacity="0.61"/>
+      <ellipse cx="32" cy="18" rx="2.5" ry="2" fill="#ffffff" opacity="0.52"/>
+    </g>
+  </g>
+</svg>

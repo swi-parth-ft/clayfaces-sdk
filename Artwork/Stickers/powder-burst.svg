@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="300" viewBox="0 0 300 300">
+  <title>Powder Burst</title>
+  <defs>
+    <radialGradient id="porcelain" cx=".29" cy=".22" r=".87">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="37%" stop-color="#f7fbff"/>
+      <stop offset="72%" stop-color="#e3e6f2"/>
+      <stop offset="100%" stop-color="#bac1d7"/>
+    </radialGradient>
+  </defs>
+  <g transform="translate(62 4) scale(1.7300 1.6600)">
+    <path d="M18 86 C3 86 -1 74 4 63 Q7 54 17 52 C12 35 24 22 39 28 C44 3 74 5 79 32 C93 30 99 42 94 54 C106 63 98 84 83 85 Q49 90 18 86Z" fill="url(#porcelain)"/>
+    <path d="M44 25 Q52 14 62 19" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.72"/>
+  </g>
+</svg>

@@ -1,0 +1,27 @@
+// !$*UTF8*$!
+{
+    archiveVersion = 1;
+    classes = {};
+    objectVersion = 56;
+    objects = {
+        A10000000000000000000001 = {isa = PBXProject; buildConfigurationList = A1000000000000000000000C; compatibilityVersion = "Xcode 14.0"; developmentRegion = en; knownRegions = (en, Base); mainGroup = A10000000000000000000002; packageReferences = (A10000000000000000000012); productRefGroup = A10000000000000000000003; projectDirPath = ""; projectRoot = ""; targets = (A10000000000000000000004); };
+        A10000000000000000000002 = {isa = PBXGroup; children = (A10000000000000000000005,A10000000000000000000003); sourceTree = "<group>"; };
+        A10000000000000000000003 = {isa = PBXGroup; name = Products; children = (A10000000000000000000006); sourceTree = "<group>"; };
+        A10000000000000000000004 = {isa = PBXNativeTarget; buildConfigurationList = A1000000000000000000000D; buildPhases = (A10000000000000000000008,A10000000000000000000009); buildRules = (); dependencies = (); name = ClayfacesExample; productName = ClayfacesExample; productReference = A10000000000000000000006; productType = "com.apple.product-type.application"; packageProductDependencies = (A10000000000000000000013); };
+        A10000000000000000000005 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClayfacesExample.swift; sourceTree = "<group>"; };
+        A10000000000000000000006 = {isa = PBXFileReference; explicitFileType = wrapper.application; path = ClayfacesExample.app; sourceTree = BUILT_PRODUCTS_DIR; };
+        A10000000000000000000007 = {isa = PBXBuildFile; fileRef = A10000000000000000000005; };
+        A10000000000000000000008 = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (A10000000000000000000007); runOnlyForDeploymentPostprocessing = 0; };
+        A10000000000000000000009 = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (A10000000000000000000014); runOnlyForDeploymentPostprocessing = 0; };
+        A1000000000000000000000C = {isa = XCConfigurationList; buildConfigurations = (A1000000000000000000000E,A1000000000000000000000F); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+        A1000000000000000000000D = {isa = XCConfigurationList; buildConfigurations = (A10000000000000000000010,A10000000000000000000011); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+        A1000000000000000000000E = {isa = XCBuildConfiguration; name = Debug; buildSettings = {ONLY_ACTIVE_ARCH = YES; SDKROOT = iphoneos; ALWAYS_SEARCH_USER_PATHS = NO; ARCHS = "$(ARCHS_STANDARD)"; IPHONEOS_DEPLOYMENT_TARGET = 26.0; }; };
+        A1000000000000000000000F = {isa = XCBuildConfiguration; name = Release; buildSettings = {SDKROOT = iphoneos; ALWAYS_SEARCH_USER_PATHS = NO; ARCHS = "$(ARCHS_STANDARD)"; IPHONEOS_DEPLOYMENT_TARGET = 26.0; }; };
+        A10000000000000000000010 = {isa = XCBuildConfiguration; name = Debug; buildSettings = {PRODUCT_NAME = ClayfacesExample; PRODUCT_BUNDLE_IDENTIFIER = studio.clayfaces.example; GENERATE_INFOPLIST_FILE = YES; INFOPLIST_KEY_UILaunchScreen_Generation = YES; INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES; MARKETING_VERSION = 1.0; CURRENT_PROJECT_VERSION = 1; TARGETED_DEVICE_FAMILY = "1,2"; SWIFT_VERSION = 6.0; CODE_SIGN_STYLE = Automatic; }; };
+        A10000000000000000000011 = {isa = XCBuildConfiguration; name = Release; buildSettings = {PRODUCT_NAME = ClayfacesExample; PRODUCT_BUNDLE_IDENTIFIER = studio.clayfaces.example; GENERATE_INFOPLIST_FILE = YES; INFOPLIST_KEY_UILaunchScreen_Generation = YES; INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES; MARKETING_VERSION = 1.0; CURRENT_PROJECT_VERSION = 1; TARGETED_DEVICE_FAMILY = "1,2"; SWIFT_VERSION = 6.0; CODE_SIGN_STYLE = Automatic; }; };
+        A10000000000000000000012 = {isa = XCLocalSwiftPackageReference; relativePath = ..; };
+        A10000000000000000000013 = {isa = XCSwiftPackageProductDependency; package = A10000000000000000000012; productName = Clayfaces; };
+        A10000000000000000000014 = {isa = PBXBuildFile; productRef = A10000000000000000000013; };
+    };
+    rootObject = A10000000000000000000001;
+}

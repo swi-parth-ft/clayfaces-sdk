@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="300" viewBox="0 0 300 300">
+  <title>Burst Ripple</title>
+  <defs>
+    <linearGradient id="brass" x1="0" y1="0" x2=".7" y2="1">
+      <stop offset="0%" stop-color="#fff8b2"/>
+      <stop offset="37%" stop-color="#ffd972"/>
+      <stop offset="72%" stop-color="#e9a549"/>
+      <stop offset="100%" stop-color="#bc7441"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(57 100) scale(1.8800 1.1600)">
+    <path d="M6 55 C8 40 35 30 60 34 C80 36 95 45 95 54 C95 68 60 76 37 70 C20 68 4 63 6 55Z" fill="none" stroke="url(#brass)" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+    <path d="M17 49 Q36 39 55 40" fill="none" stroke="#fff9d1" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" opacity="0.84"/>
+  </g>
+</svg>

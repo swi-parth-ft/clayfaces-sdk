@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400">
+  <title>Sunring Near</title>
+  <defs>
+    <linearGradient id="brass" x1="0" y1="0" x2=".7" y2="1">
+      <stop offset="0%" stop-color="#fff8b2"/>
+      <stop offset="37%" stop-color="#ffd972"/>
+      <stop offset="72%" stop-color="#e9a549"/>
+      <stop offset="100%" stop-color="#bc7441"/>
+    </linearGradient>
+  </defs>
+  <path d="M37 196 C34 225 139 237 232 212 C309 193 352 167 349 151" fill="none" stroke="#ffd493" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" opacity="0.17"/>
+  <path d="M37 196 C34 225 139 237 232 212 C309 193 352 167 349 151" fill="none" stroke="#e7ae5d" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+  <path d="M37 196 C34 225 139 237 232 212 C309 193 352 167 349 151" fill="none" stroke="url(#brass)" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+  <g transform="translate(0 -2.4)">
+    <path d="M37 196 C34 225 139 237 232 212 C309 193 352 167 349 151" fill="none" stroke="#fff6b3" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.88"/>
+  </g>
+</svg>

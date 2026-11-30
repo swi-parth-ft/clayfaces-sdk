@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#f6f4ef" />
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="./example.css" />
+    <title>Clayfaces Studio</title>
+  </head>
+  <body>
+    <main>
+      <section class="preview">
+        <h1>Clayfaces</h1>
+        <div id="stage"></div>
+        <div class="stageTools"><button id="front">Front view</button></div>
+      </section>
+      <section class="panel">
+        <h2>Character studio</h2>
+        <label
+          >Performance
+          <span class="line"
+            ><select id="action"></select
+            ><button id="play">Play</button></span
+          ></label
+        >
+        <details>
+          <summary>Facial controls</summary>
+          <div id="expression"></div>
+          <button id="relax">Return to idle</button>
+        </details>
+        <h3>Appearance</h3>
+        <label
+          >Category
+          <select id="category"></select
+        ></label>
+        <div id="fields"></div>
+        <div class="files">
+          <button id="save">Save look</button
+          ><button id="load">Open look</button
+          ><input
+            id="file"
+            type="file"
+            accept=".json,application/json"
+            hidden
+          />
+        </div>
+        <output id="message" role="status">Loading character…</output>
+      </section>
+    </main>
+    <script type="module" src="./example.js"></script>
+  </body>
+</html>

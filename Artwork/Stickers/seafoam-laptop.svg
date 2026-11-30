@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400">
+  <title>Seafoam Laptop</title>
+  <defs>
+    <linearGradient id="lid" x1="0" y1="0" x2=".7" y2="1">
+      <stop offset="0%" stop-color="#d9f2e9"/>
+      <stop offset="37%" stop-color="#a9d8ce"/>
+      <stop offset="72%" stop-color="#81bcba"/>
+      <stop offset="100%" stop-color="#618f98"/>
+    </linearGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2=".7" y2="1">
+      <stop offset="0%" stop-color="#d5d2e8"/>
+      <stop offset="37%" stop-color="#b7b7ce"/>
+      <stop offset="72%" stop-color="#9296ac"/>
+      <stop offset="100%" stop-color="#747992"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(4 94) scale(3.9100 2.3700)">
+    <path d="M8 3 L90 3 Q95 3 95 11 L90 84 Q90 88 85 88 L17 88 Q12 88 12 84 L5 11 Q4 3 8 3Z" fill="url(#lid)"/>
+    <path d="M8 10 Q7 6 12 6 L88 6" fill="none" stroke="#e5fcf3" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" opacity="0.88"/>
+    <path d="M5 86 L91 86 L99 91 Q101 95 95 97 Q51 101 6 97 Q0 97 1 92Z" fill="url(#metal)"/>
+    <path d="M6 93 Q49 96 94 93" fill="none" stroke="#e3e0ec" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+    <path d="M49 54 Q40 52 38 43 Q48 42 50 50 Q51 39 63 38 Q62 51 50 55Z" fill="#699f9f"/>
+    <path d="M41 44 Q46 45 49 51 M53 49 Q56 44 60 42" fill="none" stroke="#ceede3" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+  </g>
+</svg>

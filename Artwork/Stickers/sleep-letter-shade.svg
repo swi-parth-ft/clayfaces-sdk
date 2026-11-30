@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400">
+  <title>Sleep Letter Shade</title>
+  <defs/>
+  <g opacity=".22">
+    <g transform="translate(235 227) scale(0.2600 0.3300)">
+      <path d="M20 23 L79 17 L28 80 L84 75" fill="none" stroke="#665880" stroke-width="18" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+    </g>
+    <g transform="translate(268 203) scale(0.2400 0.2800)">
+      <path d="M20 23 L79 17 L28 80 L84 75" fill="none" stroke="#665880" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+    </g>
+  </g>
+</svg>
