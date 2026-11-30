@@ -2,7 +2,7 @@
 
 Clayfaces is a customizable 3D head-and-hands avatar kit for iOS and the web. It includes 95 appearance controls, 54 animated performances, and a working example for each platform.
 
-[Download the developer kit](https://github.com/swi-parth-ft/clayfaces-sdk/releases/latest) · [Try the demo and guides](https://swi-parth-ft.github.io/clayfaces/)
+[Download the developer kit](https://github.com/swi-parth-ft/clayfaces-sdk/releases/latest) · [Try the demo and guides](https://swi-parth-ft.github.io/clayfaces/) · [Buy me a coffee](https://buymeacoffee.com/parthant)
 
 The [MIT license](LICENSE) covers the complete Clayfaces kit, including the source code, examples, character models, hands, customization assets, textures, sticker artwork, and animation data on both platforms. The bundled Three.js library carries its own [MIT copyright notice](Web/vendor/THREE-LICENSE.txt).
 
